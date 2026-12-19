@@ -1,0 +1,60 @@
+# AWS Cloud Practitioner · CLF-C02
+
+**Start with the [two-page roadmap](output/pdf/00_Start_here/00_Roadmap.pdf), then open [Chapter 01](output/pdf/01_Chapters/01_Cloud_economics.pdf).** Everything you need for the core path is in the PDFs. No AWS account, payment details or software setup required.
+
+## How to use one chapter
+
+1. Read the first page. The branching diagram groups related concepts. The arrows below trace an example.
+2. Read one illustrated lesson. Pause and redraw it without looking. A lesson can be a whole study session.
+3. Cover the answers in the workbook. Try a few questions aloud and explain why the closest alternative is wrong.
+4. Try the last page. If you can explain the example in your own words, tick the box below by changing `[ ]` to `[x]`. Otherwise revisit the relevant lesson. There is no catch-up schedule.
+
+**Resume at** chapter ___ / page ___ / question ___
+
+## 01 · Chapters
+
+- [ ] [01 · Cloud economics](output/pdf/01_Chapters/01_Cloud_economics.pdf) — Why rent capacity?
+- [ ] [02 · Architecture and migration](output/pdf/01_Chapters/02_Architecture_and_migration.pdf) — Where should the shop run?
+- [ ] [03 · Compute and deployment](output/pdf/01_Chapters/03_Compute_and_deployment.pdf) — What runs the code?
+- [ ] [04 · Storage and backup](output/pdf/01_Chapters/04_Storage_and_backup.pdf) — Where does each file belong?
+- [ ] [05 · Databases and migration](output/pdf/01_Chapters/05_Databases_and_migration.pdf) — How will you read the data?
+- [ ] [06 · Identity and encryption](output/pdf/01_Chapters/06_Identity_and_encryption.pdf) — Who can read the receipts?
+- [ ] [07 · Security and monitoring](output/pdf/01_Chapters/07_Security_and_monitoring.pdf) — What changed overnight?
+- [ ] [08 · Networking and delivery](output/pdf/01_Chapters/08_Networking_and_delivery.pdf) — How does a request travel?
+- [ ] [09 · Integration, analytics and AI](output/pdf/01_Chapters/09_Integration,_analytics_and_AI.pdf) — What happens after checkout?
+- [ ] [10 · Pricing and billing](output/pdf/01_Chapters/10_Pricing_and_billing.pdf) — Why did the bill increase?
+- [ ] [11 · Support and resources](output/pdf/01_Chapters/11_Support_and_resources.pdf) — Where should you ask for help?
+
+## 02 · Review
+
+- [ ] [12 · Recall sheet](output/pdf/02_Review/12_Recall.pdf) — hide the right column and work from the clues.
+- [ ] [13 · Practice exam](output/pdf/02_Review/13_Practice_exam.pdf) — record answers on paper. Stop between sets as needed. For a timed rehearsal, allow 90 minutes in one sitting.
+- [ ] [14 · Explanations and scorecard](output/pdf/02_Review/14_Answers.pdf) — check only completed questions. Give one point for the complete correct selection. Treat guesses as review items. This unofficial mock produces a raw count, not an AWS scaled score.
+
+| Question | Clue I missed | My answer | Better answer and why | Chapter to retry |
+|---|---|---|---|---|
+| Example | Who changed a rule? | CloudWatch | CloudTrail records API activity | 07 |
+| | | | | |
+
+## 03 · Nice to learn
+
+- [ ] [15 · Optional projects](output/pdf/03_Nice_to_learn/15_Nice_to_learn.pdf) — choose a bakery project or explore infrastructure as code, containers and analytics. Nothing here blocks your progress.
+
+### Optional local code
+
+Coding is outside the exam's target tasks. These examples illustrate concepts using Python 3 and the standard library. They use no network, AWS resources or credentials. Read the last page of the matching chapter for an experiment. Run one command from the folder containing this README.
+
+| Chapter | Example | Command | Expected result |
+|---|---|---|---|
+| 03 | [Run a small event handler](code/03_receipt.py) | `python code/03_receipt.py` | `{'total': 12}` |
+| 05 | [Join two tables in memory](code/05_orders.py) | `python code/05_orders.py` | `('Mina', 5)` |
+| 09 | [Model delivery to two teams](code/09_queues.py) | `python code/09_queues.py` | `order-17 on two lines` |
+| 10 | [Compare running hours](code/10_estimate.py) | `python code/10_estimate.py` | `1.60` |
+
+## Folder guide and references
+
+- `output/pdf/` contains the roadmap, individual chapters, review and optional projects in numbered folders. Use your PDF viewer's bookmarks to jump between sections.
+- `code/` contains the four standalone scripts. The chapter number matches the filename.
+- The [original illustrated guide](AWS_Cloud_Practitioner_Beginner_Illustrated_Guide.pdf) is preserved for reference in the project root. Its calendar and exam date do not apply to this path. The new PDFs adapt its lessons, questions and mock, with new maps, exercises and local page numbers. External videos are optional.
+- Check the [AWS exam guide](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/) for scope and the [certification page](https://aws.amazon.com/certification/certified-cloud-practitioner/) for exam logistics. Use the [AWS Support comparison](https://aws.amazon.com/premiumsupport/plans/) for changing plan details.
+- Before a future live lab, read [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) and [AWS Budgets guidance](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html). Budget notifications do not guarantee a spending cap.
